@@ -67,8 +67,3 @@ I'm gradually building my project portfolio as I learn.
 
 </p>
 
-<h3 align="center">💡 Learning. Building. Experimenting. Repeating. 🚀</h3>
-
-<p align="center">
-<i>Every line of code is a step forward.</i>
-</p>
